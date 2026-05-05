@@ -1,0 +1,14 @@
+[package]
+name = "teamslight"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+serialport = "4.9.0"
+
+[target.'cfg(unix)'.dependencies]
+crossterm = "0.29.0"
+
+[target.'cfg(windows)'.dependencies]
+windows-service = "0.8.0"
